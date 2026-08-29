@@ -2,6 +2,9 @@
 
 PROYECTO CONSTRUIDO EN MYSQL Workbench
 
+<img width="1134" height="742" alt="image" src="https://github.com/user-attachments/assets/5eff51ce-9e2f-4153-a1c8-cf587c3ebdc3" />
+
+
 ## Situación problema
 
 Una pequeña tienda de tecnología necesita un sistema para registrar sus productos y las
