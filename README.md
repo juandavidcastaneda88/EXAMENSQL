@@ -40,6 +40,9 @@ Una vez creada y poblada la base de datos, resolver las siguientes consultas.
 
 Mostrar el nombre del producto, precio y nombre de la categoría a la que pertenece.
 
+<img width="367" height="104" alt="image" src="https://github.com/user-attachments/assets/ef73ec26-4ae1-4b7c-9880-36881b36dcc9" />
+
+
 ## 2. Ventas realizadas
 
 Mostrar cada venta indicando:
@@ -47,6 +50,10 @@ Mostrar cada venta indicando:
 ● Fecha.
 ● Nombre completo del cliente.
 ● Nombre completo del empleado.
+
+<img width="446" height="107" alt="image" src="https://github.com/user-attachments/assets/a7c4c655-0177-4f50-a6e2-b5705762c89c" />
+
+
 ## 3. Productos por categoría
 
 
@@ -56,6 +63,9 @@ Debe utilizar:
 ● COUNT()
 ● GROUP BY
 ● ORDER BY
+
+<img width="418" height="90" alt="image" src="https://github.com/user-attachments/assets/66d03868-b866-43a4-be58-a439895a36df" />
+
 
 ##  4. Facturación por empleado
 
@@ -72,6 +82,8 @@ Debe utilizar:
 ● GROUP BY
 ● HAVING
 
+<img width="470" height="88" alt="image" src="https://github.com/user-attachments/assets/22bd8dad-2867-4607-bede-c392ed39ba36" />
+
 
 ## 5. Productos por encima del promedio
 
@@ -81,3 +93,6 @@ Mostrar:
 ● Producto.
 ● Precio.
 Debe utilizar una subconsulta y AVG().
+
+<img width="440" height="101" alt="image" src="https://github.com/user-attachments/assets/908e5b23-c1b5-4ce4-8ac9-edc96f54de2f" />
+
